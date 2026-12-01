@@ -20,10 +20,10 @@
 
 <!-- recent-activity:start -->
 - **[confera](https://github.com/StarkAg/confera)** — Confera is a student-first IEEE India conference explorer with Convex-backed usage analytics.  <sub>today</sub>
-- **[shivhardware](https://github.com/StarkAg/shivhardware)** — Shiv Hardware Store - E-commerce site with aluminium door and window pricing calculators  <sub>today</sub>
-- **[shiv-hardware-erp](https://github.com/StarkAg/shiv-hardware-erp)** — Books, billing and shop-floor software for Shiv Hardware Store, Ramgarh Cantt — Tally-style double-entry vouchers, bill builder, party accounts, cash drawer, stock and attendance on one Convex database.  <sub>today</sub>
-- **[streamlit-hallmark-theme](https://github.com/StarkAg/streamlit-hallmark-theme)**  <sub>today</sub>
-- **[shiv-panel-releases](https://github.com/StarkAg/shiv-panel-releases)** — Public installer releases for Shiv Hardware Panel (auto-update feed). Source is private.  <sub>4 days ago</sub>
+- **[shivhardware](https://github.com/StarkAg/shivhardware)** — Shiv Hardware Store - E-commerce site with aluminium door and window pricing calculators  <sub>yesterday</sub>
+- **[shiv-hardware-erp](https://github.com/StarkAg/shiv-hardware-erp)** — Books, billing and shop-floor software for Shiv Hardware Store, Ramgarh Cantt — Tally-style double-entry vouchers, bill builder, party accounts, cash drawer, stock and attendance on one Convex database.  <sub>yesterday</sub>
+- **[streamlit-hallmark-theme](https://github.com/StarkAg/streamlit-hallmark-theme)**  <sub>2 days ago</sub>
+- **[shiv-panel-releases](https://github.com/StarkAg/shiv-panel-releases)** — Public installer releases for Shiv Hardware Panel (auto-update feed). Source is private.  <sub>5 days ago</sub>
 <!-- recent-activity:end -->
 
 ## What I've shipped
