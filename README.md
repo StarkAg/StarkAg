@@ -20,10 +20,10 @@
 
 <!-- recent-activity:start -->
 - **[confera](https://github.com/StarkAg/confera)** — Confera is a student-first IEEE India conference explorer with Convex-backed usage analytics.  <sub>today</sub>
-- **[kindle-jailbreak](https://github.com/StarkAg/kindle-jailbreak)** — Jailbreak a Kindle you own and open a root shell over the USB cable (no SSH package, no cloud). SpringBreak + self-built USB-ethernet telnetd. Verified on Kindle 10th gen KT4, firmware 5.18.1.1.1. Includes a reusable technique for future devices.  <sub>3 days ago</sub>
-- **[GradeX-BITM](https://github.com/StarkAg/GradeX-BITM)** — GradeX BITM - Self-managed Academic Tracker for BIT Mesra, Lalpur Campus. Features: Class Timetable, Attendance Tracker with 75% calculations, Subject Management. Built with React + Supabase.  <sub>3 days ago</sub>
-- **[ZepNest](https://github.com/StarkAg/ZepNest)**  <sub>3 days ago</sub>
-- **[Vance](https://github.com/StarkAg/Vance)** — FINIT finance and stock journal web app with budget tracking, Groww order OCR, and Convex sync.  <sub>3 days ago</sub>
+- **[kindle-jailbreak](https://github.com/StarkAg/kindle-jailbreak)** — Jailbreak a Kindle you own and open a root shell over the USB cable (no SSH package, no cloud). SpringBreak + self-built USB-ethernet telnetd. Verified on Kindle 10th gen KT4, firmware 5.18.1.1.1. Includes a reusable technique for future devices.  <sub>4 days ago</sub>
+- **[GradeX-BITM](https://github.com/StarkAg/GradeX-BITM)** — GradeX BITM - Self-managed Academic Tracker for BIT Mesra, Lalpur Campus. Features: Class Timetable, Attendance Tracker with 75% calculations, Subject Management. Built with React + Supabase.  <sub>4 days ago</sub>
+- **[ZepNest](https://github.com/StarkAg/ZepNest)**  <sub>4 days ago</sub>
+- **[Vance](https://github.com/StarkAg/Vance)** — FINIT finance and stock journal web app with budget tracking, Groww order OCR, and Convex sync.  <sub>4 days ago</sub>
 <!-- recent-activity:end -->
 
 ## What I've shipped
