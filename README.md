@@ -20,10 +20,10 @@
 
 <!-- recent-activity:start -->
 - **[confera](https://github.com/StarkAg/confera)** — Confera is a student-first IEEE India conference explorer with Convex-backed usage analytics.  <sub>today</sub>
-- **[sahi-recharge](https://github.com/StarkAg/sahi-recharge)** — Sahi Recharge: the cheapest Jio and Airtel prepaid plans, side by side, in Hindi and English  <sub>yesterday</sub>
-- **[kindle-jailbreak](https://github.com/StarkAg/kindle-jailbreak)** — Jailbreak a Kindle you own and open a root shell over the USB cable (no SSH package, no cloud). SpringBreak + self-built USB-ethernet telnetd. Verified on Kindle 10th gen KT4, firmware 5.18.1.1.1. Includes a reusable technique for future devices.  <sub>6 days ago</sub>
-- **[GradeX-BITM](https://github.com/StarkAg/GradeX-BITM)** — GradeX BITM - Self-managed Academic Tracker for BIT Mesra, Lalpur Campus. Features: Class Timetable, Attendance Tracker with 75% calculations, Subject Management. Built with React + Supabase.  <sub>6 days ago</sub>
-- **[ZepNest](https://github.com/StarkAg/ZepNest)**  <sub>6 days ago</sub>
+- **[sahi-recharge](https://github.com/StarkAg/sahi-recharge)** — Sahi Recharge: the cheapest Jio and Airtel prepaid plans, side by side, in Hindi and English  <sub>2 days ago</sub>
+- **[kindle-jailbreak](https://github.com/StarkAg/kindle-jailbreak)** — Jailbreak a Kindle you own and open a root shell over the USB cable (no SSH package, no cloud). SpringBreak + self-built USB-ethernet telnetd. Verified on Kindle 10th gen KT4, firmware 5.18.1.1.1. Includes a reusable technique for future devices.  <sub>1 week ago</sub>
+- **[GradeX-BITM](https://github.com/StarkAg/GradeX-BITM)** — GradeX BITM - Self-managed Academic Tracker for BIT Mesra, Lalpur Campus. Features: Class Timetable, Attendance Tracker with 75% calculations, Subject Management. Built with React + Supabase.  <sub>1 week ago</sub>
+- **[ZepNest](https://github.com/StarkAg/ZepNest)**  <sub>1 week ago</sub>
 <!-- recent-activity:end -->
 
 ## What I've shipped
